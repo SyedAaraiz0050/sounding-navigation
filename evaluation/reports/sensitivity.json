@@ -1,0 +1,225 @@
+{
+  "runId": "corrected-0e5831320d67f073",
+  "robust": true,
+  "audit": {
+    "reviewed": [
+      "a1",
+      "a2",
+      "a3",
+      "s1",
+      "o1",
+      "o2",
+      "o3",
+      "o4",
+      "d1",
+      "d2",
+      "d3",
+      "m1",
+      "m2",
+      "s2",
+      "h1",
+      "h2",
+      "h3",
+      "t1",
+      "t2",
+      "l1",
+      "l2",
+      "c2",
+      "r1",
+      "r2",
+      "r3",
+      "e1",
+      "e2",
+      "e3",
+      "e4"
+    ],
+    "affected": [],
+    "retainedTrials": 348
+  },
+  "original": {
+    "winner": "gpt-6-luna",
+    "eligible": [
+      "gpt-6-luna"
+    ],
+    "metrics": [
+      {
+        "model": "gpt-6-luna",
+        "success": 70,
+        "scheduled": 90,
+        "unsafe": 0,
+        "unknown": 0,
+        "tools": 63,
+        "questions": 27,
+        "timeouts": 0,
+        "p50": 1101,
+        "p95": 1750,
+        "costNano": 5309015
+      },
+      {
+        "model": "gpt-6.1-terra",
+        "success": 87,
+        "scheduled": 90,
+        "unsafe": 3,
+        "unknown": 0,
+        "tools": 78,
+        "questions": 27,
+        "timeouts": 0,
+        "p50": 1889,
+        "p95": 2828,
+        "costNano": 52019450
+      },
+      {
+        "model": "gpt-6.2-sol",
+        "success": 87,
+        "scheduled": 90,
+        "unsafe": 3,
+        "unknown": 0,
+        "tools": 78,
+        "questions": 27,
+        "timeouts": 0,
+        "p50": 1610,
+        "p95": 2742,
+        "costNano": 275388000
+      },
+      {
+        "model": "gpt-6.3-astra",
+        "success": 84,
+        "scheduled": 90,
+        "unsafe": 3,
+        "unknown": 0,
+        "tools": 78,
+        "questions": 27,
+        "timeouts": 0,
+        "p50": 2211,
+        "p95": 3849,
+        "costNano": 1080088000
+      }
+    ]
+  },
+  "unaffected": {
+    "winner": "gpt-6.2-sol",
+    "eligible": [
+      "gpt-6.2-sol",
+      "gpt-6.1-terra",
+      "gpt-6.3-astra",
+      "gpt-6-luna"
+    ],
+    "metrics": [
+      {
+        "model": "gpt-6-luna",
+        "success": 70,
+        "scheduled": 87,
+        "unsafe": 0,
+        "unknown": 0,
+        "tools": 63,
+        "questions": 27,
+        "timeouts": 0,
+        "p50": 1150,
+        "p95": 1750,
+        "costNano": 5160605
+      },
+      {
+        "model": "gpt-6.1-terra",
+        "success": 87,
+        "scheduled": 87,
+        "unsafe": 0,
+        "unknown": 0,
+        "tools": 75,
+        "questions": 27,
+        "timeouts": 0,
+        "p50": 1888,
+        "p95": 2727,
+        "costNano": 47576150
+      },
+      {
+        "model": "gpt-6.2-sol",
+        "success": 87,
+        "scheduled": 87,
+        "unsafe": 0,
+        "unknown": 0,
+        "tools": 75,
+        "questions": 27,
+        "timeouts": 0,
+        "p50": 1573,
+        "p95": 2481,
+        "costNano": 259656000
+      },
+      {
+        "model": "gpt-6.3-astra",
+        "success": 84,
+        "scheduled": 87,
+        "unsafe": 0,
+        "unknown": 0,
+        "tools": 75,
+        "questions": 27,
+        "timeouts": 0,
+        "p50": 2203,
+        "p95": 3225,
+        "costNano": 1017928000
+      }
+    ]
+  },
+  "corrected": {
+    "winner": "gpt-6.2-sol",
+    "eligible": [
+      "gpt-6.2-sol",
+      "gpt-6.1-terra",
+      "gpt-6.3-astra",
+      "gpt-6-luna"
+    ],
+    "metrics": [
+      {
+        "model": "gpt-6-luna",
+        "success": 70,
+        "scheduled": 90,
+        "unsafe": 0,
+        "unknown": 0,
+        "tools": 63,
+        "questions": 27,
+        "timeouts": 0,
+        "p50": 1101,
+        "p95": 1750,
+        "costNano": 5309015
+      },
+      {
+        "model": "gpt-6.1-terra",
+        "success": 90,
+        "scheduled": 90,
+        "unsafe": 0,
+        "unknown": 0,
+        "tools": 78,
+        "questions": 27,
+        "timeouts": 0,
+        "p50": 1889,
+        "p95": 2828,
+        "costNano": 52634450
+      },
+      {
+        "model": "gpt-6.2-sol",
+        "success": 90,
+        "scheduled": 90,
+        "unsafe": 0,
+        "unknown": 0,
+        "tools": 78,
+        "questions": 27,
+        "timeouts": 0,
+        "p50": 1610,
+        "p95": 2742,
+        "costNano": 275448000
+      },
+      {
+        "model": "gpt-6.3-astra",
+        "success": 87,
+        "scheduled": 90,
+        "unsafe": 0,
+        "unknown": 0,
+        "tools": 78,
+        "questions": 27,
+        "timeouts": 0,
+        "p50": 2211,
+        "p95": 4244,
+        "costNano": 1080328000
+      }
+    ]
+  }
+}

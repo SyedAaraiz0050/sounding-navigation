@@ -1,0 +1,15 @@
+.git/
+.env*
+*.env
+node_modules/
+public/
+test-results/
+playwright-report/
+coverage/
+.tmp/
+tests/
+scripts/
+docs/
+.github/
+db/
+evaluation/results.csv

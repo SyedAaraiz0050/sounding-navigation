@@ -1,0 +1,33 @@
+.place-search {
+  display: grid;
+  min-width: 0;
+  gap: 5px;
+  padding: 13px 16px;
+  border-left: 3px solid var(--teal);
+  border-radius: 0 12px 12px 0;
+  background: var(--bg);
+  overflow-wrap: anywhere;
+}
+.place-search > small {
+  font-weight: 650;
+  color: var(--teal);
+  line-height: 1.4;
+}
+.place-search > strong {
+  font-size: 1rem;
+  line-height: 1.35;
+}
+.place-search > p {
+  font-size: 0.83rem;
+  line-height: 1.5;
+  color: var(--muted);
+}
+.place-search > .text-btn {
+  min-height: 40px;
+  margin-top: 1px;
+  justify-self: start;
+}
+.line-name small.access-note {
+  color: var(--amber);
+  font-weight: 530;
+}

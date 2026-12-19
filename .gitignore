@@ -1,0 +1,16 @@
+node_modules/
+.env
+.env.*
+!.env.example
+*.env
+*.key
+*.pem
+*.log
+public/
+dist/
+.vercel/
+test-results/
+playwright-report/
+coverage/
+*.tsbuildinfo
+.tmp/

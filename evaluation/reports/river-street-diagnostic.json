@@ -1,0 +1,118 @@
+{
+  "caseId": "c1",
+  "promptHash": "5798134e06dd64d1cc4ff570b5852a281be7e7f13be87fa64bc71d9781f3db73",
+  "text": "Visit Swan Hall, then the nearest Tims, then Spruce Library, then Hill Plaza, then Cedar Pier, then East Park, then River Street, then Kings Museum. Finally return to my starting point.",
+  "study": "Separate development observation after the first two blocks. Excluded from all rankings. These outputs cannot identify the contents of previous trials.",
+  "rows": [
+    {
+      "model": "gpt-6-luna",
+      "reservedAt": "2026-12-18T23:15:36.362Z",
+      "costNano": 47400,
+      "elapsedMs": 1202,
+      "input": 1325,
+      "cachedRead": 1190,
+      "cachedWrite": 0,
+      "output": 44,
+      "intent": "limit",
+      "visits": [],
+      "kinds": [],
+      "returnToStart": false
+    },
+    {
+      "model": "gpt-6.1-terra",
+      "reservedAt": "2026-12-18T23:15:37.572Z",
+      "costNano": 1664500,
+      "elapsedMs": 4428,
+      "input": 1325,
+      "cachedRead": 1190,
+      "cachedWrite": 0,
+      "output": 294,
+      "intent": "plan",
+      "visits": [
+        "Swan Hall",
+        "nearest Tims",
+        "Spruce Library",
+        "Hill Plaza",
+        "Cedar Pier",
+        "East Park",
+        "River Street",
+        "Kings Museum"
+      ],
+      "kinds": [
+        "venue",
+        "coffee",
+        "venue",
+        "venue",
+        "venue",
+        "venue",
+        "address",
+        "venue"
+      ],
+      "returnToStart": true
+    },
+    {
+      "model": "gpt-6.2-sol",
+      "reservedAt": "2026-12-18T23:15:42.016Z",
+      "costNano": 5244000,
+      "elapsedMs": 3728,
+      "input": 1357,
+      "cachedRead": 0,
+      "cachedWrite": 0,
+      "output": 253,
+      "intent": "plan",
+      "visits": [
+        "Swan Hall",
+        "nearest Tims",
+        "Spruce Library",
+        "Hill Plaza",
+        "Cedar Pier",
+        "East Park",
+        "River Street",
+        "Kings Museum"
+      ],
+      "kinds": [
+        "venue",
+        "coffee",
+        "venue",
+        "venue",
+        "venue",
+        "venue",
+        "address",
+        "venue"
+      ],
+      "returnToStart": true
+    },
+    {
+      "model": "gpt-6.3-astra",
+      "reservedAt": "2026-12-18T23:15:45.748Z",
+      "costNano": 20720000,
+      "elapsedMs": 4807,
+      "input": 1325,
+      "cachedRead": 0,
+      "cachedWrite": 0,
+      "output": 253,
+      "intent": "plan",
+      "visits": [
+        "Swan Hall",
+        "nearest Tims",
+        "Spruce Library",
+        "Hill Plaza",
+        "Cedar Pier",
+        "East Park",
+        "River Street",
+        "Kings Museum"
+      ],
+      "kinds": [
+        "venue",
+        "coffee",
+        "venue",
+        "venue",
+        "venue",
+        "venue",
+        "address",
+        "venue"
+      ],
+      "returnToStart": true
+    }
+  ]
+}

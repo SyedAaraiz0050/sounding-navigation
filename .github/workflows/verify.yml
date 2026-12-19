@@ -1,0 +1,61 @@
+name: Verify Sounding
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: verify-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  regression:
+    # This workflow runs only on included minutes after the owner confirms
+    # the account has a hard zero paid overage limit. No provider credentials.
+    if: vars.CI_FREE_APPROVED == 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    services:
+      postgres:
+        image: postgres:17-alpine
+        env:
+          POSTGRES_USER: sounding
+          POSTGRES_DB: testing
+          POSTGRES_PASSWORD: ci-${{ github.run_id }}-${{ github.run_attempt }}
+        ports:
+          - 5432:5432
+        options: >-
+          --health-cmd "pg_isready -U sounding -d testing"
+          --health-interval 5s --health-timeout 5s --health-retries 10
+    env:
+      TEST_DATABASE_URL: postgresql://sounding:ci-${{ github.run_id }}-${{ github.run_attempt }}@127.0.0.1:5432/testing
+      AI_ENABLED: "false"
+      MAPS_ENABLED: "false"
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: 24
+          package-manager-cache: false
+      - run: npm ci --ignore-scripts --no-fund --no-audit
+      - run: npm run check
+      - run: npm run lint
+      - run: npm test
+      - run: npm run evaluate
+      - name: Detect a deliberate reversed order
+        run: |
+          if npm run evaluate -- --negative-control > /tmp/negative.log 2>&1; then
+            echo "Fault injection was not detected"
+            exit 1
+          fi
+          grep -F "R02" /tmp/negative.log
+      - run: npm run package:vercel
+      - run: npm run verify:package
+      - run: npx playwright install --with-deps chromium
+      - run: npm run test:e2e

@@ -1,0 +1,10 @@
+node_modules
+public
+coverage
+test-results
+playwright-report
+*.csv
+.tmp
+package-lock.json
+evaluation/reports
+db/*.sql
